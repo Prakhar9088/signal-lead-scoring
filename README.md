@@ -5,7 +5,7 @@ lead feed, scores each lead against a weighted signal model, and routes the
 result into HubSpot with the correct lifecycle stage — with a Slack alert
 fired the moment a "Hot" lead appears.
 
-Built to demonstrate the core of what a **GTM Engineer** actually ships:
+Built to demonstrate the core of what a **GTM & Growth Marketer** actually ships:
 signal-based prospecting, transparent scoring logic (not a black box),
 CRM-native routing, and orchestration via n8n.
 
